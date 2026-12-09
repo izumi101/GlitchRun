@@ -1,4 +1,4 @@
-# Unreal Engine 5 — build/cache folders (regenerated automatically)
+# Unreal Engine 5 вЂ” build/cache folders (regenerated automatically)
 Binaries/
 Intermediate/
 Saved/
@@ -31,3 +31,19 @@ Thumbs.db
 
 # local helper scripts
 Tools/
+
+# Fab packs NOT used by the game (sounds we need are copied into Content/Final/Audio). Re-add from Fab if needed.
+Content/All_Glitch_Textures/
+Content/Cues/
+Content/CyberpunkSciFi1/
+Content/CyberwavePack/
+Content/GlitchNoises/
+Content/HealthDamageSFX/
+Content/Interface_And_Item_Sounds/
+Content/NeonParallax/
+Content/SciFiUISFX/
+Content/SciFi_Ambience_Vol1/
+Content/SciFi_UI_SFX_Pack_Vol_1_Holographic_Glitch_And_Bubble_Sounds/
+Content/Wavs/
+Content/WhooshSFXPackLite/
+AutoScreenshot.png
