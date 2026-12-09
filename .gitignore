@@ -28,3 +28,6 @@ Thumbs.db
 *.7z
 *.mp4
 *.mkv
+
+# local helper scripts
+Tools/
