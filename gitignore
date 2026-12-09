@@ -1,0 +1,30 @@
+# Unreal Engine 5 — build/cache folders (regenerated automatically)
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+Packaged/
+
+# Plugin build output
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# IDE / OS
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+Thumbs.db
+.DS_Store
+
+# Packaged game builds and videos go to Google Drive, not GitHub
+*.zip
+*.7z
+*.mp4
+*.mkv
